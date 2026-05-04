@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Contador de cafe</string>
+    <string name="title_activity_main">Contador de cafe</string>
+</resources>
